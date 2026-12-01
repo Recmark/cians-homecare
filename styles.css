@@ -101,6 +101,10 @@ html:not(.js) .js-only { display: none; }
   text-decoration: none; text-align: center; white-space: nowrap;
   transition: background-color 0.2s, transform 0.25s var(--ease);
 }
+@media (hover: hover) {
+  .btn:hover, .presets button:hover { transform: translateY(-4px); }
+  .slot:hover .lid { transform: translateY(-3px); }
+}
 .btn:active { transform: scale(0.96); }
 .btn.ink { background: var(--ink); color: var(--on-deep); }
 .btn.ink:hover { background: var(--deep); }
